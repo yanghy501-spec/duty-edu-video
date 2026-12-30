@@ -24,6 +24,6 @@ QR로 접속하면 과목별 링크가 한 화면에 나옵니다. 링크마다 
 
 https://yanghy501-spec.github.io/duty-edu-video/
 
-게시 브랜치는 `gh-pages`입니다. `main`과 같은 내용을 유지합니다. 링크를 고칠 때는 `gh-pages` 브랜치의 `index.html`을 고쳐야 페이지에 반영됩니다.
+게시 브랜치는 `main`입니다. `main`의 `index.html`을 고치면 페이지에 반영됩니다.
 
 QR을 배포한 뒤에는 저장소 이름을 바꾸지 않습니다. 이름을 바꾸면 이미 배포한 QR이 모두 연결되지 않습니다.
